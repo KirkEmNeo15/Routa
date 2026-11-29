@@ -177,7 +177,9 @@ It writes SQL that you review and apply. The running app never calls OSRM. See
 [database/tools/README.md](database/tools/README.md).
 
 ## Screenshots
-_Placeholders: replace with real screenshots (save them in `docs/screenshots/`)._
+<img width="1920" height="1080" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/1ccf17c0-76f7-4fce-b3db-8020c412f79e" />
+<img width="1920" height="1080" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/5f1136e9-2128-43b2-8e6e-9eafd0a8dc5a" />
+
 
 | Screen | File to add |
 |---|---|
